@@ -6,6 +6,7 @@ Esta rama la decidimos crear para poder utilizar el tutorial dado en las 3 prime
 Por lo tanto, creamos esta rama para familiarizarnos con el entorno y entender como funciona todo un poco antes de empezar a realizar el proyecto.
 Para la creación del proyecto hicimos uso de Spring boot que corresponde con una extensión de Spring la cual utiliza Maven para gestionar las dependencias y construir el proyecto. La función de Spring boot es simplificar la configuración y la creación de aplicaciones Java.
 # Pre-release
+Esta rama será en la que haremos merge para probar el código realizado hasta ahora y probar si hay algún fallo. Si detectasemos algún problema, se corregiría en esta misma pero si no ya haríamos merge sobre la de Master indicando que está todo listo para lanzarlo a los usuarios finales.
 # Registro-Log in
 # Funcionalidad-BuscarRestaurantes
 # DarAlta-modificar-menu
