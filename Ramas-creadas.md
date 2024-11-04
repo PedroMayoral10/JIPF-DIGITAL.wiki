@@ -1,9 +1,7 @@
 # Master 
 Rama en la cual se lanzarán las versiones finales de nuestro proyecto. En nuestro caso serán 2 versiones (primera y segunda entrega).
-
 # Desarrollo 
 Rama principal en la cual se van realizando merge de las distintas funcionalidades que se van desarrollando a lo largo del proyecto para que el resto de personas puedan tener el trabajo actualizado con el trabajo de las otras personas.
-
 # Test
 Esta rama la decidimos crear para poder utilizar el tutorial dado en las 3 primeras prácticas, en las cuales estuvimos hablando de la creación del proyecto, la organización y la creación de la base de datos. 
 Por lo tanto, creamos esta rama para familiarizarnos con el entorno y entender como funciona todo un poco antes de empezar a realizar el proyecto.
@@ -20,6 +18,6 @@ En esta rama realizaremos una funcionalidad en la que, una vez hecho el log-in c
 # Realizar-Pedido
 En esta rama desarrollaremos la funcionalidad para realizar pedidos. El cliente seleccionará el menú deseado y un desplegable procederá a mostrar todos los ítems del menú. Estos ítems presentarán su tipo y precio correspondiente, además dispondrán de un botón para poder seleccionarlos como parte de nuestro pedido. Una vez escogidos los ítems deseados se mostrarán en la parte izquierda de nuestra pantalla. En ella se mostrará de nuevo la información de los ítems además de un botón de borrado por si seleccionamos erróneamente uno de los productos. Una vez tengamos el pedido listo pasaremos a realizar el pago. Para ello deberemos ingresar nuestros datos de dirección y el método de pago. Se mostrará por pantalla la suma total del costo de nuestro pedido y podremos confirmar el pago. Una vez confirmado podremos volver al menú principal. Cabe recalcar que en todo momento se dispone de un botón que nos permite regresar al paso anterior. Además implementamos una funcionalidad que nos permite consultar los pedidos realizados mostrándonos una factura con datos del pedido como el id, el estado del pedido o la fecha en la que se ha realizado el mismo.
 # Funcionalidades-repartidor
-
-
+Desarrollaremos las funcionalidades de los repartidores en esta rama. Una vez realizado el log-in como repartidores, empezaremos con la posibilidad de visualizar los distintos pedidos asignados, los cuales mostrarán su respectiva información. A continuación pasaremos al apartado registrar recogida, donde se mostraran los pedidos pagados y podrás marcarlos como recogidos una vez el local termine su preparación. Por último tenemos registrar entrega, funcionalidad encargada de responder a la necesidad de dar una confirmación una vez que el pedido haya sido entregado al cliente.
 # Organizarcodigo_y_css
+En esta rama nos centraremos en organizar y dar formato al los códigos empleados para poder desarrollar nuestro software. Además aplicaremos conocimientos de CSS para poder modificar los .html, estas modificaciones les otorgarán un aporte estético que permitirá a nuestro software poseer una interfaz más atractiva, fácil y accesible para el usuario. 
