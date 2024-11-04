@@ -5,9 +5,9 @@ En Scrum son muy comunes los Sprints porque tienen como objetivo progresar en se
 ## Issues y Product Backlog
 Para organizar la primera entrega del trabajo, decidimos hacer uso de una tabla Kanban en la cual expondríamos nuestros Issues (corresponden a una pestaña del propio GitHub) que son como su propio nombre indica "problemas" en los cuales en nuestro caso indicamos los distintos casos de uso a realizar. Estos a su vez, se pueden visualizar en el Product Backlog, donde los dividíamos en sus respectivas fases según lo avanzado que estaban cada uno. 
 Cabe recalcar que cada uno de ellos tenían asignados una prioridad, para así saber que era lo más importante y por donde empezar primero.
-Las fases que hemos mencionado anteriormente corresponden:
--Backlog: aquí se pondrán los casos de uso que tendremos que realizar.
--Ready: es una fase la cual indica que casos de uso se pueden empezar a realizar por la situación en la que nos encontramos en el rpoyecto.
--In progress: fase que indica que se está realizando el caso de uso.
--In review: se corrigen y se detallan los últimos pasos antes de lanzarlo.
+## Fases del Product Backlog 
+### Backlog: aquí se pondrán los casos de uso que tendremos que realizar.
+### Ready: es una fase la cual indica que casos de uso se pueden empezar a realizar por la situación en la que nos encontramos en el rpoyecto.
+### In progress: fase que indica que se está realizando el caso de uso.
+### In review: se corrigen y se detallan los últimos pasos antes de lanzarlo.
 -Done: indicamos que casos de uso ya se han realizado.
