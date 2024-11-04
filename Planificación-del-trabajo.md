@@ -10,4 +10,4 @@ Cabe recalcar que cada uno de ellos tenían asignados una prioridad, para así s
 ### Ready: es una fase la cual indica que casos de uso se pueden empezar a realizar por la situación en la que nos encontramos en el rpoyecto.
 ### In progress: fase que indica que se está realizando el caso de uso.
 ### In review: se corrigen y se detallan los últimos pasos antes de lanzarlo.
--Done: indicamos que casos de uso ya se han realizado.
+### Done: indicamos que casos de uso ya se han realizado.
